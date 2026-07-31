@@ -1,0 +1,48 @@
+.tentang-container{
+
+    display:flex;
+    justify-content:center;
+    margin-top:50px;
+
+}
+
+
+.tentang-card{
+
+    width:600px;
+    background:rgb(22, 18, 18);
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+}
+
+
+.tentang-card h1{
+
+    text-align:center;
+    margin-bottom:20px;
+
+}
+
+
+.tentang-card h2{
+
+    margin-top:25px;
+    margin-bottom:10px;
+
+}
+
+
+.tentang-card p{
+
+    line-height:1.6;
+
+}
+
+
+.tentang-card li{
+
+    margin:8px 0;
+
+}

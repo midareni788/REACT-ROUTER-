@@ -1,0 +1,26 @@
+.notfound{
+    text-align: center;
+    margin-top: 100px;
+}
+
+.notfound h1{
+    font-size: 90px;
+    color: #2563eb;
+}
+
+.notfound h2{
+    margin-top: 10px;
+}
+
+.notfound p{
+    margin: 20px;
+}
+
+.btn-home{
+    display: inline-block;
+    padding: 12px 25px;
+    background: #2563eb;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+}
